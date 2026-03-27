@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog - The Heights Blog</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="information.html">Information</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="blog-post" id="post1">
+        <h2>Post Title 1</h2>
+        <p>Content for post 1 goes here...</p>
+        <button class="like-btn">❤️ 0</button>
+
+        <div class="comments">
+          <h3>Comments</h3>
+          <div id="comment-list"></div>
+          <input type="text" id="comment-input" placeholder="Add a comment" />
+          <button onclick="addComment()">Post</button>
+        </div>
+      </section>
+
+      <section class="blog-post" id="post2">
+        <h2>Post Title 2</h2>
+        <p>Content for post 2 goes here...</p>
+        <button class="like-btn">❤️ 0</button>
+
+        <div class="comments">
+          <h3>Comments</h3>
+          <div id="comment-list2"></div>
+          <input type="text" id="comment-input2" placeholder="Add a comment" />
+          <button onclick="addComment2()">Post</button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 The Heights Blog</p>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+  </body>
+</html>
